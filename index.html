@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Nama Anda</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#09090f;
+    --card:#111827;
+    --border:#1f2937;
+    --primary:#00e5ff;
+    --text:#ffffff;
+    --muted:#94a3b8;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.7;
+}
+
+body::before{
+    content:'';
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top left, rgba(0,229,255,.08), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(0,229,255,.08), transparent 30%);
+    z-index:-1;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.cv-card{
+    background:rgba(17,24,39,.85);
+    backdrop-filter:blur(20px);
+    border:1px solid var(--border);
+    border-radius:28px;
+    overflow:hidden;
+}
+
+.hero{
+    padding:60px 40px;
+    text-align:center;
+    border-bottom:1px solid var(--border);
+}
+
+.profile-frame{
+    width:180px;
+    height:180px;
+    margin:auto;
+    padding:4px;
+    border-radius:50%;
+    background:linear-gradient(
+    135deg,
+    #00e5ff,
+    #4f46e5
+    );
+}
+
+.profile-frame img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:50%;
+    background:#0f172a;
+}
+
+.hero h1{
+    margin-top:25px;
+    font-size:2.8rem;
+    font-weight:800;
+}
+
+.hero p{
+    color:var(--muted);
+    margin-top:10px;
+}
+
+.hero-line{
+    width:120px;
+    height:4px;
+    margin:25px auto 0;
+    border-radius:20px;
+    background:linear-gradient(
+    90deg,
+    #00e5ff,
+    #4f46e5
+    );
+}
+
+.section{
+    padding:35px 40px;
+    border-bottom:1px solid var(--border);
+}
+
+.section:last-child{
+    border-bottom:none;
+}
+
+.section-title{
+    font-size:1.1rem;
+    font-weight:700;
+    color:var(--primary);
+    margin-bottom:20px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.timeline-item{
+    margin-bottom:25px;
+}
+
+.timeline-item:last-child{
+    margin-bottom:0;
+}
+
+.timeline-item h3{
+    font-size:1.05rem;
+}
+
+.timeline-item span{
+    color:var(--muted);
+    font-size:.9rem;
+}
+
+.timeline-item p{
+    margin-top:8px;
+    color:#d1d5db;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.skill{
+    padding:10px 16px;
+    border-radius:999px;
+    border:1px solid #334155;
+    background:#0f172a;
+    font-size:.9rem;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:16px;
+}
+
+.project{
+    padding:18px;
+    border-radius:16px;
+    background:#0f172a;
+    border:1px solid #1e293b;
+}
+
+.project h4{
+    margin-bottom:8px;
+}
+
+.project p{
+    color:var(--muted);
+    font-size:.95rem;
+}
+
+.contact{
+    display:grid;
+    gap:12px;
+}
+
+.contact-item{
+    padding:14px;
+    border-radius:14px;
+    background:#0f172a;
+    border:1px solid #1e293b;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+}
+
+.socials{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-bottom:20px;
+}
+
+.socials a{
+    text-decoration:none;
+    color:white;
+    padding:12px 18px;
+    border-radius:12px;
+    background:#0f172a;
+    border:1px solid #1e293b;
+    transition:.3s;
+}
+
+.socials a:hover{
+    transform:translateY(-3px);
+    border-color:var(--primary);
+    box-shadow:0 0 15px rgba(0,229,255,.25);
+}
+
+.download-btn{
+    display:inline-block;
+    margin-top:20px;
+    text-decoration:none;
+    color:#000;
+    background:var(--primary);
+    padding:12px 22px;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.copy{
+    margin-top:25px;
+    color:var(--muted);
+    font-size:.9rem;
+}
+
+@media(max-width:768px){
+
+.hero{
+    padding:40px 20px;
+}
+
+.section{
+    padding:25px 20px;
+}
+
+.hero h1{
+    font-size:2rem;
+}
+
+.profile-frame{
+    width:140px;
+    height:140px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="cv-card">
+
+<header class="hero">
+
+<div class="profile-frame">
+<img src="https://via.placeholder.com/400" alt="Profile Photo">
+</div>
+
+<h1>Nama Lengkap Anda</h1>
+
+<p>
+Full Stack Developer • Network Engineer • Automation Builder
+</p>
+
+<div class="hero-line"></div>
+
+</header>
+
+<section class="section">
+
+<h2 class="section-title">Tentang Saya</h2>
+
+<p>
+Saya adalah seorang profesional yang berfokus pada pengembangan aplikasi web,
+otomasi sistem, cloud infrastructure, networking, dan transformasi digital.
+Memiliki pengalaman membangun solusi modern yang efisien, scalable, dan mudah digunakan.
+</p>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Pengalaman</h2>
+
+<div class="timeline-item">
+<h3>Senior Full Stack Developer</h3>
+<span>2023 - Sekarang</span>
+<p>
+Mengembangkan SaaS, dashboard bisnis, sistem manajemen pelanggan,
+otomasi WhatsApp, dan aplikasi berbasis cloud.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Network Engineer</h3>
+<span>2021 - 2023</span>
+<p>
+Mengelola server Linux, MikroTik, monitoring jaringan,
+dan deployment layanan internet skala UMKM.
+</p>
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Pendidikan</h2>
+
+<div class="timeline-item">
+<h3>S1 Teknik Informatika</h3>
+<span>Nama Universitas</span>
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills">
+
+<span class="skill">HTML5</span>
+<span class="skill">CSS3</span>
+<span class="skill">JavaScript</span>
+<span class="skill">PHP</span>
+<span class="skill">Laravel</span>
+<span class="skill">Python</span>
+<span class="skill">Linux</span>
+<span class="skill">Docker</span>
+<span class="skill">MySQL</span>
+<span class="skill">PostgreSQL</span>
+<span class="skill">MikroTik</span>
+<span class="skill">Cloudflare</span>
+<span class="skill">Nginx</span>
+<span class="skill">Git</span>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h4>Project Alpha</h4>
+<p>
+Platform manajemen operasional dan dashboard monitoring berbasis web.
+</p>
+</div>
+
+<div class="project">
+<h4>Project Beta</h4>
+<p>
+Sistem billing dan automasi pelanggan berbasis cloud.
+</p>
+</div>
+
+<div class="project">
+<h4>Project Gamma</h4>
+<p>
+Sistem monitoring jaringan dan notifikasi real-time.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">Kontak</h2>
+
+<div class="contact">
+
+<div class="contact-item">
+📧 email@domain.com
+</div>
+
+<div class="contact-item">
+📱 +62 812 3456 7890
+</div>
+
+<div class="contact-item">
+📍 Indonesia
+</div>
+
+<div class="contact-item">
+🌐 www.websiteanda.com
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="socials">
+
+<a href="https://github.com/username" target="_blank">GitHub</a>
+
+<a href="https://linkedin.com/in/username" target="_blank">LinkedIn</a>
+
+<a href="https://instagram.com/username" target="_blank">Instagram</a>
+
+<a href="https://facebook.com/username" target="_blank">Facebook</a>
+
+<a href="https://x.com/username" target="_blank">X/Twitter</a>
+
+<a href="https://youtube.com/@username" target="_blank">YouTube</a>
+
+</div>
+
+<a href="#" class="download-btn" onclick="window.print()">
+Download PDF
+</a>
+
+<div class="copy">
+© 2026 Nama Anda • All Rights Reserved
+</div>
+
+</footer>
+
+</div>
+
+</div>
+
+</body>
+</html>
